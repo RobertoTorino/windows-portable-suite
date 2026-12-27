@@ -1,3 +1,14 @@
+Changelog: 27-12-2026 01:05:24
+
+Added. The page has Home in its menu and a button View on GitHub.
+Added. The README shows the address of the website in a box at the top (address.svg).
+Fixed. The README is laid out as those of the other website projects. It is saved as UTF-8; it was UTF-16.
+Fixed. The license says that Remote Play is under AGPL-3.0.
+
+Changelog: 26-12-2026 19:52:55
+
+Added. Game Loader has its new icon, a blue controller, and the pictures show the new portal.
+
 Changelog: 26-12-2026 14:08:50
 
 Added. The page says that RT opens your games, and its pictures show the new portal.
